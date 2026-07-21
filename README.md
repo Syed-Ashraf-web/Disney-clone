@@ -1,6 +1,5 @@
 # Disney-clone
 A frontend Disney+ clone built with React. Includes responsive design, dynamic routing, and a sleek UI that replicates the Disney+ streaming experience.
-# Hotstar-Clone
 
 ![image](https://github.com/SanojAhamed/Hotstar-Clone/assets/97176600/8823e771-282e-4a00-b284-d35548c3412a)
 
